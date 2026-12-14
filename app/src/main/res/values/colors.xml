@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="delijn_yellow">#FFDD00</color>
+    <color name="delijn_yellow_dark">#F0C400</color>
+    <color name="delijn_black">#121212</color>
+    <color name="delijn_text">#1A1A1A</color>
+    <color name="delijn_muted">#6B7280</color>
+    <color name="white">#FFFFFF</color>
+    <color name="chip_on_time">#CDEBEE</color>
+    <color name="chip_early">#CDE8D5</color>
+    <color name="chip_late">#F6C9D1</color>
+    <color name="chip_cancelled">#F6C9D1</color>
+    <color name="text_imminent">#E24B00</color>
+    <color name="text_cancelled">#C2185B</color>
+    <color name="search_bg">#FFF8CC</color>
+</resources>

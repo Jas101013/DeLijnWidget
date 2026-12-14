@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DeLijnWidget" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/delijn_yellow</item>
+        <item name="colorOnPrimary">@color/delijn_black</item>
+        <item name="android:statusBarColor">@color/delijn_yellow</item>
+        <item name="android:navigationBarColor">@color/delijn_yellow</item>
+        <item name="android:windowBackground">@color/delijn_yellow</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

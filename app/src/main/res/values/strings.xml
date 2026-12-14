@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">De Lijn Halt</string>
+    <string name="widget_name">De Lijn halte</string>
+    <string name="route_widget_name">De Lijn Route</string>
+    <string name="search_hint">Zoek een halte</string>
+    <string name="nearby">In de buurt</string>
+    <string name="pick_stop">Kies een halte voor de widget</string>
+    <string name="no_results">Geen haltes gevonden</string>
+    <string name="no_departures">Geen doorkomsten</string>
+    <string name="choose_stop">Zoek en kies een halte</string>
+    <string name="add_widget">Voeg een widget toe vanaf je startscherm:\nlang indrukken → Widgets → De Lijn halte</string>
+    <string name="refresh">Vernieuwen</string>
+    <string name="digitaal_opstappen">Digitaal opstappen</string>
+    <string name="ik_zit_er_op">Ik zit er op</string>
+    <string name="cancelled">Rijdt niet</string>
+    <string name="does_not_run">Rijdt niet</string>
+    <string name="min_unit">min</string>
+    <string name="minutes_format">%d min</string>
+    <string name="rt_label">rt</string>
+    <string name="location_needed">Locatie is nodig om haltes in de buurt te tonen</string>
+    <string name="api_error">De Lijn is even niet bereikbaar</string>
+    <string name="widget_description">Volgende doorkomst aan een De Lijn-halte</string>
+    <string name="route_widget_description">Voortgang en aankomsttijd op je busroute</string>
+    <string name="select_route">Kies je busroute</string>
+    <string name="no_routes_configured">Geen routes ingesteld.\nOpen de app om busroutes toe te voegen.</string>
+    <string name="add_route">Route toevoegen</string>
+    <string name="my_routes">Mijn Routes</string>
+    <string name="haltes">Haltes</string>
+    <string name="from_stop">Vertrekhalte</string>
+    <string name="to_stop">Bestemming</string>
+    <string name="line_number">Lijnnummer</string>
+    <string name="route_name">Naam route</string>
+    <string name="save_route">Route opslaan</string>
+    <string name="delete_route">Route verwijderen</string>
+
+    <!-- Setup & Settings -->
+    <string name="welcome_title">Welkom bij De Lijn Widget</string>
+    <string name="welcome_subtitle">Om de wiget te kunnen gebruiken moet je een api aanvragen. Alle instucties en uitleg staan op de readme op github.</string>
+    <string name="api_key_primary_label">De Lijn Primary API Key (Verplicht)</string>
+    <string name="api_key_hint">Vul je API key in</string>
+    <string name="api_key_secondary_label">De Lijn Secondary API Key (Optioneel)</string>
+    <string name="api_key_secondary_hint">Optionele reserve key</string>
+    <string name="webhooks_section_title">MacroDroid / Custom Webhooks (Optioneel)</string>
+    <string name="webhooks_subtitle">Het lukte niet om de app het digitaal opstappen menu te laten openen. Daarom heb ik het met Macrodroid webhooks gedaan. Er komt mischien later nog instructies voor maar voor nu kun je het gewoon uitzetten.</string>
+    <string name="webhook_digitaal_label">Webhook URL: Digitaal opstappen</string>
+    <string name="webhook_ik_zit_er_op_label">Webhook URL: Ik zit er op (Stuurt een bericht naar een chat dat je op de bus zit)</string>
+
+    <!-- Widget Knoppen Visibility Options -->
+    <string name="widget_buttons_section_title">Widget Knoppen (Optioneel)</string>
+    <string name="widget_buttons_subtitle">Kies welke knoppen zichtbaar zijn op de widgets</string>
+    <string name="show_btn_digitaal_label">Digitaal opstappen knop tonen</string>
+    <string name="show_btn_ik_zit_er_op_label">Ik zit er op knop tonen</string>
+    <string name="show_btn_refresh_label">Herladen knop tonen</string>
+    <string name="show_btn_arrow_label">Pijl / Volgende knop tonen</string>
+
+    <string name="btn_save_setup">Opslaan &amp; Starten</string>
+    <string name="settings_title">Instellingen</string>
+    <string name="api_key_required_error">Vul een primaire API Key in om door te gaan</string>
+    <string name="settings_saved">Instellingen opgeslagen</string>
+    <string name="webhook_not_configured">Stel de webhook URL in via de app-instellingen</string>
+</resources>

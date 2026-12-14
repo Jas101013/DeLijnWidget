@@ -1,0 +1,4 @@
+## Copy to local.properties and fill in your values.
+delijn.primary.key=YOUR_PRIMARY_KEY
+delijn.secondary.key=YOUR_SECONDARY_KEY
+sdk.dir=C\:\\Users\\YOU\\AppData\\Local\\Android\\Sdk
