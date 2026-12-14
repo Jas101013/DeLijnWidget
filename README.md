@@ -1,4 +1,5 @@
-# De Lijn Halt
+# AI's Discription
+## De Lijn Halt
 
 Android app + home-screen widget for the next De Lijn departure at a stop you pick. The yellow cards follow the official halt-board look: line badge, destination, live minutes, route, and scheduled time with delay.
 
